@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cs00ut57u5xid"
-path="res://.godot/imported/Autumn_entities (16 x 16).png-ac927ff960a4f929472b00127a1c190c.ctex"
+uid="uid://fi1ilfufdcv7"
+path="res://.godot/imported/Metal_Wire_fence (16 x 16).png-2bf1163f26e34536774b03c104be62d4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/TyleMap/Autumn_entities (16 x 16).png"
-dest_files=["res://.godot/imported/Autumn_entities (16 x 16).png-ac927ff960a4f929472b00127a1c190c.ctex"]
+source_file="res://assets/sprites/5 - Misc. universal tiles/Metal_Wire_fence (16 x 16).png"
+dest_files=["res://.godot/imported/Metal_Wire_fence (16 x 16).png-2bf1163f26e34536774b03c104be62d4.ctex"]
 
 [params]
 

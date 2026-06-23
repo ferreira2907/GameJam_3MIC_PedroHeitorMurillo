@@ -1,0 +1,288 @@
+[gd_scene format=4 uid="uid://cfjb5oaofomo1"]
+
+[ext_resource type="PackedScene" uid="uid://d321kb6bf0d37" path="res://entities/player.tscn" id="1_e2knd"]
+[ext_resource type="Script" uid="uid://wrg74xn1kyqr" path="res://scene/forest.gd" id="1_ja8kk"]
+[ext_resource type="TileSet" uid="uid://crj2m3yt26fb6" path="res://tiles/decoration.tres" id="2_2xpkg"]
+[ext_resource type="Texture2D" uid="uid://b7s3vqw5e5vax" path="res://assets/sprites/2 - Autumn Forest/Background parts/6 - Distant_trees.png" id="3_gbfvw"]
+[ext_resource type="Texture2D" uid="uid://ce1vhf4nnfcj2" path="res://assets/sprites/2 - Autumn Forest/Background parts/5 - Tree_row_BG_2.png" id="4_qxlj4"]
+[ext_resource type="Texture2D" uid="uid://ck8ajn52r3qic" path="res://assets/sprites/2 - Autumn Forest/Background parts/4 - Tree_row_BG_1.png" id="5_jo4av"]
+[ext_resource type="Texture2D" uid="uid://bv1s42gn0exv4" path="res://assets/sprites/2 - Autumn Forest/Background parts/3 - Bottom_leaf_piles.png" id="6_jxvlp"]
+[ext_resource type="Texture2D" uid="uid://dkp7ichqljii6" path="res://assets/sprites/2 - Autumn Forest/Background parts/2 - Trees.png" id="7_gwku7"]
+[ext_resource type="Texture2D" uid="uid://bijval7cy38y" path="res://assets/sprites/2 - Autumn Forest/Background parts/1 - Leaf_top.png" id="8_64es3"]
+[ext_resource type="Texture2D" uid="uid://dss4ysh0s7ie3" path="res://assets/sprites/2 - Autumn Forest/Terrain (16 x 16).png" id="9_jo4av"]
+[ext_resource type="Texture2D" uid="uid://cjc6n36l3387w" path="res://assets/sprites/door and crystals.png" id="10_jxvlp"]
+[ext_resource type="PackedScene" uid="uid://80mu4juitru1" path="res://entities/level_end.tscn" id="12_64es3"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jxvlp"]
+texture = ExtResource("9_jo4av")
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+11:1/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+11:2/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+12:3/0 = 0
+13:3/0 = 0
+15:3/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+11:4/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+11:5/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+4:8/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_gwku7"]
+sources/0 = SubResource("TileSetAtlasSource_jxvlp")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gwku7"]
+texture = ExtResource("10_jxvlp")
+19:4/0 = 0
+20:4/0 = 0
+62:4/0 = 0
+63:4/0 = 0
+67:4/0 = 0
+68:4/0 = 0
+70:4/0 = 0
+19:5/0 = 0
+20:5/0 = 0
+21:5/0 = 0
+22:5/0 = 0
+23:5/0 = 0
+24:5/0 = 0
+25:5/0 = 0
+26:5/0 = 0
+62:5/0 = 0
+63:5/0 = 0
+64:5/0 = 0
+65:5/0 = 0
+66:5/0 = 0
+67:5/0 = 0
+68:5/0 = 0
+69:5/0 = 0
+70:5/0 = 0
+71:5/0 = 0
+19:6/0 = 0
+20:6/0 = 0
+21:6/0 = 0
+22:6/0 = 0
+23:6/0 = 0
+24:6/0 = 0
+25:6/0 = 0
+26:6/0 = 0
+62:6/0 = 0
+63:6/0 = 0
+64:6/0 = 0
+65:6/0 = 0
+66:6/0 = 0
+67:6/0 = 0
+68:6/0 = 0
+69:6/0 = 0
+70:6/0 = 0
+71:6/0 = 0
+65:7/0 = 0
+48:8/0 = 0
+49:8/0 = 0
+50:8/0 = 0
+51:8/0 = 0
+52:8/0 = 0
+53:8/0 = 0
+54:8/0 = 0
+55:8/0 = 0
+56:8/0 = 0
+57:8/0 = 0
+58:8/0 = 0
+59:8/0 = 0
+60:8/0 = 0
+61:8/0 = 0
+62:8/0 = 0
+63:8/0 = 0
+64:8/0 = 0
+65:8/0 = 0
+66:8/0 = 0
+67:8/0 = 0
+68:8/0 = 0
+69:8/0 = 0
+70:8/0 = 0
+71:8/0 = 0
+72:8/0 = 0
+73:8/0 = 0
+74:8/0 = 0
+75:8/0 = 0
+76:8/0 = 0
+77:8/0 = 0
+78:8/0 = 0
+79:8/0 = 0
+80:8/0 = 0
+81:8/0 = 0
+82:8/0 = 0
+83:8/0 = 0
+84:8/0 = 0
+85:8/0 = 0
+86:8/0 = 0
+58:10/0 = 0
+59:10/0 = 0
+60:10/0 = 0
+61:10/0 = 0
+62:10/0 = 0
+63:10/0 = 0
+64:10/0 = 0
+65:10/0 = 0
+66:10/0 = 0
+67:10/0 = 0
+68:10/0 = 0
+69:10/0 = 0
+70:10/0 = 0
+71:10/0 = 0
+72:10/0 = 0
+73:10/0 = 0
+74:10/0 = 0
+75:10/0 = 0
+58:11/0 = 0
+59:11/0 = 0
+60:11/0 = 0
+61:11/0 = 0
+62:11/0 = 0
+63:11/0 = 0
+64:11/0 = 0
+65:11/0 = 0
+66:11/0 = 0
+67:11/0 = 0
+68:11/0 = 0
+69:11/0 = 0
+70:11/0 = 0
+71:11/0 = 0
+72:11/0 = 0
+73:11/0 = 0
+74:11/0 = 0
+75:11/0 = 0
+10:9/size_in_atlas = Vector2i(26, 21)
+10:9/0 = 0
+10:32/size_in_atlas = Vector2i(29, 21)
+10:32/0 = 0
+47:19/0 = 0
+53:14/size_in_atlas = Vector2i(11, 12)
+53:14/0 = 0
+68:14/size_in_atlas = Vector2i(12, 12)
+68:14/next_alternative_id = 2
+68:14/0 = 0
+68:14/1 = 1
+50:33/size_in_atlas = Vector2i(16, 15)
+50:33/0 = 0
+67:33/size_in_atlas = Vector2i(15, 15)
+67:33/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_64es3"]
+sources/0 = SubResource("TileSetAtlasSource_gwku7")
+
+[node name="Forest" type="Node2D" unique_id=1469231714]
+script = ExtResource("1_ja8kk")
+metadata/_edit_horizontal_guides_ = [151.0]
+metadata/_edit_vertical_guides_ = [977.0]
+
+[node name="TilesMap" type="Node" parent="." unique_id=159306606]
+
+[node name="Terrain" type="TileMapLayer" parent="TilesMap" unique_id=341580576]
+tile_map_data = PackedByteArray("AAAAAAwAAAABAAMAAAABAAwAAAACAAMAAAACAAwAAAACAAMAAAADAAwAAAACAAMAAAAEAAwAAAACAAMAAAAFAAwAAAACAAMAAAAGAAwAAAACAAMAAAAHAAwAAAACAAMAAAAIAAwAAAACAAMAAAAJAAwAAAACAAMAAAAKAAwAAAACAAMAAAALAAwAAAACAAMAAAAMAAwAAAACAAMAAAANAAwAAAACAAMAAAAOAAwAAAACAAMAAAAcAAwAAAAEAAYAAAAdAAwAAAAEAAYAAAAeAAwAAAAFAAYAAAAfAAwAAAAEAAEAAAAgAAwAAAACAAMAAAAhAAwAAAACAAMAAAAiAAwAAAACAAMAAAAjAAwAAAACAAMAAAAkAAwAAAACAAMAAAAlAAwAAAACAAMAAAAmAAwAAAACAAMAAAAnAAwAAAACAAMAAAAPAAwAAAACAAMAAAAQAAwAAAACAAMAAAARAAwAAAACAAMAAAASAAwAAAACAAMAAAATAAwAAAADAAYAAAAUAAwAAAAEAAYAAAAVAAwAAAAEAAYAAAAWAAwAAAAEAAYAAAAXAAwAAAAEAAYAAAAYAAwAAAAEAAYAAAAZAAwAAAAEAAYAAAAaAAwAAAAEAAYAAAAbAAwAAAAEAAYAAAAoAAwAAAACAAMAAAApAAwAAAACAAMAAAAqAAwAAAACAAMAAAArAAwAAAACAAMAAAAsAAwAAAACAAMAAAAtAAwAAAACAAMAAAAuAAwAAAACAAMAAAAvAAwAAAACAAMAAAAwAAwAAAACAAMAAAAxAAwAAAACAAMAAAAyAAwAAAACAAMAAAAzAAwAAAACAAMAAAA0AAwAAAACAAMAAAA1AAwAAAACAAMAAAA2AAwAAAACAAMAAAA3AAwAAAACAAMAAAA4AAwAAAACAAMAAAA5AAwAAAACAAMAAAA6AAwAAAACAAMAAAA7AAwAAAACAAMAAAA8AAwAAAAHAAMAAAATAAsAAAADAAUAAAATAAoAAAABAAMAAAAUAAoAAAACAAMAAAAVAAoAAAADAAMAAAAVAAkAAAADAAIAAAAWAAkAAAAEAAQAAAAVAAgAAAABAAMAAAAWAAgAAAACAAMAAAAXAAgAAAADAAMAAAAXAAcAAAADAAUAAAAXAAYAAAABAAMAAAAYAAYAAAACAAMAAAAZAAYAAAACAAMAAAAaAAYAAAACAAMAAAAbAAYAAAACAAMAAAAcAAYAAAACAAMAAAAdAAYAAAACAAMAAAAaAAsAAAACAAMAAAAbAAsAAAACAAMAAAAeAAsAAAAFAAUAAAAeAAgAAAAFAAUAAAAeAAcAAAAFAAUAAAAeAAYAAAAHAAMAAAAZAAoAAAAFAAUAAAAZAAkAAAAFAAUAAAAZAAgAAAAEAAQAAAAZAAcAAAAEAAQAAAAYAAcAAAAEAAQAAAAYAAgAAAAEAAQAAAAYAAkAAAAEAAQAAAAXAAkAAAAEAAQAAAAXAAoAAAAEAAQAAAAWAAoAAAAEAAQAAAAWAAsAAAAEAAQAAAAVAAsAAAAEAAQAAAAUAAsAAAAEAAQAAAAXAAsAAAAEAAQAAAAYAAsAAAAEAAQAAAAYAAoAAAAEAAQAAAAaAAcAAAAEAAQAAAAaAAgAAAAEAAYAAAAbAAgAAAAEAAYAAAAbAAcAAAAEAAQAAAAcAAcAAAAEAAQAAAAcAAgAAAAEAAYAAAAcAAsAAAACAAMAAAAdAAsAAAADAAMAAAAdAAgAAAAEAAQAAAAdAAcAAAAEAAQAAAAZAAsAAAAFAAMAAAAnAAoAAAABAAMAAAAoAAoAAAACAAMAAAApAAoAAAAHAAMAAAAqAAgAAAABAAMAAAArAAgAAAACAAMAAAAsAAgAAAAHAAMAAAAtAAYAAAABAAMAAAAuAAYAAAACAAMAAAAvAAYAAAAHAAMAAAArAAQAAAAHAAMAAAAqAAQAAAAGAAMAAAApAAQAAAABAAMAAAAlAAIAAAABAAMAAAAmAAIAAAACAAMAAAAnAAIAAAAHAAMAAAA=")
+tile_set = ExtResource("2_2xpkg")
+
+[node name="FakeTerrain" type="TileMapLayer" parent="TilesMap" unique_id=1048642684]
+z_index = 2
+tile_map_data = PackedByteArray("AAAeAAkAAAAFAAUAAAAeAAoAAAAFAAUAAAAdAAkAAAADAAUAAAAdAAoAAAADAAUAAAA=")
+tile_set = SubResource("TileSet_gwku7")
+
+[node name="DoorCrystals" type="TileMapLayer" parent="TilesMap" unique_id=307471298]
+scale = Vector2(0.1, 0.1)
+tile_map_data = PackedByteArray("AABOAHIAAAA1AA4AAAATAWgAAABDACEAAABMAm4AAAAKACAAAACDAQ8AAABEAA4AAAA=")
+tile_set = SubResource("TileSet_64es3")
+
+[node name="Decoration" type="TileMapLayer" parent="TilesMap" unique_id=1193780293]
+tile_set = ExtResource("2_2xpkg")
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=1731806629]
+
+[node name="6" type="ParallaxLayer" parent="ParallaxBackground" unique_id=2048596996]
+motion_scale = Vector2(0.1, 0.1)
+motion_mirroring = Vector2(288, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/6" unique_id=668114022]
+texture_repeat = 2
+texture = ExtResource("3_gbfvw")
+centered = false
+
+[node name="5" type="ParallaxLayer" parent="ParallaxBackground" unique_id=196491852]
+motion_scale = Vector2(0.2, 0.2)
+motion_mirroring = Vector2(288, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/5" unique_id=253394747]
+texture_repeat = 2
+texture = ExtResource("4_qxlj4")
+centered = false
+
+[node name="4" type="ParallaxLayer" parent="ParallaxBackground" unique_id=222517036]
+motion_scale = Vector2(0.3, 0.3)
+motion_mirroring = Vector2(288, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/4" unique_id=2060598627]
+texture_repeat = 2
+texture = ExtResource("5_jo4av")
+centered = false
+
+[node name="3" type="ParallaxLayer" parent="ParallaxBackground" unique_id=795813515]
+motion_scale = Vector2(0.4, 0.4)
+motion_mirroring = Vector2(288, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/3" unique_id=936181424]
+texture_repeat = 2
+texture = ExtResource("6_jxvlp")
+centered = false
+
+[node name="2" type="ParallaxLayer" parent="ParallaxBackground" unique_id=705603400]
+motion_scale = Vector2(0.5, 0.5)
+motion_mirroring = Vector2(288, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/2" unique_id=831484910]
+texture_repeat = 2
+texture = ExtResource("7_gwku7")
+centered = false
+
+[node name="1" type="ParallaxLayer" parent="ParallaxBackground" unique_id=380137537]
+motion_mirroring = Vector2(288, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/1" unique_id=1542114518]
+texture_repeat = 2
+texture = ExtResource("8_64es3")
+centered = false
+
+[node name="player" parent="." unique_id=215711380 instance=ExtResource("1_e2knd")]
+position = Vector2(14, 177)
+
+[node name="levelEnd" parent="." unique_id=1023530191 instance=ExtResource("12_64es3")]
+next_level = "game"
+
+[node name="CollisionShape2D" parent="levelEnd" index="0" unique_id=852622971]
+position = Vector2(947, 167)
+
+[editable path="player"]
+[editable path="levelEnd"]

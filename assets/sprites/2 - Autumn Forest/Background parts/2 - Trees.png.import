@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://e64gintx3ttx"
-path="res://.godot/imported/testeGround.png-48f29c22584691fc1c5ff69eadb42a39.ctex"
+uid="uid://dkp7ichqljii6"
+path="res://.godot/imported/2 - Trees.png-08083ab734530c7adfc36b87298203d8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/testeGround.png"
-dest_files=["res://.godot/imported/testeGround.png-48f29c22584691fc1c5ff69eadb42a39.ctex"]
+source_file="res://assets/sprites/2 - Autumn Forest/Background parts/2 - Trees.png"
+dest_files=["res://.godot/imported/2 - Trees.png-08083ab734530c7adfc36b87298203d8.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://pdhpr5khmajh"
-path="res://.godot/imported/Terrain (16 x 16).png-bf046f5c5b0d8ee1216b8e37b328ab41.ctex"
+uid="uid://dh5u5y0n0rg50"
+path="res://.godot/imported/_Complete_static_BG_(288 x 208).png-85989d14cb018f951fd7f0cb1cf95a8d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/TyleMap/Terrain (16 x 16).png"
-dest_files=["res://.godot/imported/Terrain (16 x 16).png-bf046f5c5b0d8ee1216b8e37b328ab41.ctex"]
+source_file="res://assets/sprites/3 - Tropics/Background parts/_Complete_static_BG_(288 x 208).png"
+dest_files=["res://.godot/imported/_Complete_static_BG_(288 x 208).png-85989d14cb018f951fd7f0cb1cf95a8d.ctex"]
 
 [params]
 

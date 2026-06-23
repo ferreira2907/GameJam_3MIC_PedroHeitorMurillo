@@ -1,0 +1,16 @@
+[gd_scene format=4 uid="uid://bhatypxkofp32"]
+
+[ext_resource type="PackedScene" uid="uid://d321kb6bf0d37" path="res://entities/player.tscn" id="1_bmxgx"]
+[ext_resource type="TileSet" uid="uid://crj2m3yt26fb6" path="res://tiles/decoration.tres" id="2_ry6l7"]
+
+[node name="Tropic" type="Node2D" unique_id=812403888]
+
+[node name="player" parent="." unique_id=215711380 instance=ExtResource("1_bmxgx")]
+position = Vector2(33, 41)
+
+[node name="Terrain" type="TileMapLayer" parent="." unique_id=358486790]
+tile_map_data = PackedByteArray("AAAAAAwAAgABAAMAAAABAAwAAgACAAMAAAACAAwAAgACAAMAAAADAAwAAgACAAMAAAAEAAwAAgACAAMAAAAFAAwAAgACAAMAAAALAAwAAgACAAMAAAAMAAwAAgACAAMAAAANAAwAAgACAAMAAAAOAAwAAgACAAMAAAAPAAwAAgACAAMAAAAQAAwAAgACAAMAAAARAAwAAgACAAMAAAASAAwAAgACAAMAAAATAAwAAgACAAMAAAAUAAwAAgACAAMAAAAVAAwAAgACAAMAAAAWAAwAAgACAAMAAAAXAAwAAgAHAAMAAAAIAAsAAgAPAAMAAAA=")
+tile_set = ExtResource("2_ry6l7")
+
+[node name="Decoration" type="TileMapLayer" parent="Terrain" unique_id=550400925]
+tile_set = ExtResource("2_ry6l7")
